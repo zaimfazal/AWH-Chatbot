@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWH Engineering College Chatbot</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Site Header -->
+    <header class="site-header">
+        <div class="header-left">
+            <img src="https://awhengg.org/static/public/frontpage/images/logo.png?v=20/10/2020" alt="AWH Logo"
+                class="college-logo">
+            <div class="college-text">
+                <h1>AWH ENGINEERING COLLEGE</h1>
+                <p>Affiliated to APJ Abdul Kalam Technological University and Approved by AICTE</p>
+            </div>
+        </div>
+        <div class="header-right">
+            <img src="https://awhengg.org/static/public/frontpage/images/ISO.jpg?v=03/06/2025" alt="ISO Logo"
+                class="cert-logo">
+            <img src="https://awhengg.org/static/public/frontpage/images/nba.png?v=05/06/2025" alt="NBA Logo"
+                class="cert-logo">
+        </div>
+    </header>
+
+    <!-- Main Page Content -->
+    <main class="page-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1 class="hero-title">Welcome to Excellence</h1>
+            <p class="hero-subtitle">Moulding competent, socially committed Engineering professionals through Quality
+                Education since 2001.</p>
+        </section>
+
+        <!-- Glass Cards Grid -->
+        <div class="info-grid">
+            <!-- About Card -->
+            <article class="glass-card">
+                <h2 class="card-title">🏫 About Us</h2>
+                <p class="card-text">
+                    AWH Engineering College (AWHEC) is a premier self-financing college in Kozhikode, Kerala.
+                    Managed by the Association for Welfare of Handicapped (AWH), we are dedicated to providing
+                    world-class technical education on a serene 28-acre campus.
+                </p>
+            </article>
+
+            <!-- Vision Card -->
+            <article class="glass-card">
+                <h2 class="card-title">🎯 Our Vision</h2>
+                <p class="card-text">
+                    To mould competent, socially committed Engineering professionals through Quality Education
+                    that meets international standards.
+                </p>
+            </article>
+
+            <!-- Mission Card -->
+            <article class="glass-card">
+                <h2 class="card-title">🚀 Our Mission</h2>
+                <p class="card-text">
+                    • Provide a sound basis for engineering principles.<br>
+                    • Impart employability skills through training.<br>
+                    • Inculcate human values through social outreach.
+                </p>
+            </article>
+        </div>
+    </main>
+    <div class="chat-container hidden">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="bot-avatar">
+                <img src="https://awhengg.org/static/public/frontpage/images/logo.png?v=20/10/2020" alt="AWH Logo">
+            </div>
+            <div class="bot-info">
+                <h1>AWH Assist</h1>
+                <div class="bot-status">
+                    <span class="status-dot"></span> Online
+                </div>
+            </div>
+            <button class="minimize-btn" id="minimizeBtn" aria-label="Minimize Chat">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+            </button>
+        </header>
+
+        <!-- Chat Area -->
+        <div class="messages-area" id="messagesArea">
+            <!-- Messages will be injected here JS -->
+        </div>
+
+        <!-- Typing Indicator Container (Hidden by default) -->
+        <div class="typing-indicator" id="typingIndicator">
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+        </div>
+
+        <!-- Quick Replies -->
+        <div class="quick-replies" id="quickReplies">
+            <button class="chip" data-query="Departments">Departments</button>
+            <button class="chip" data-query="Courses">Courses</button>
+            <button class="chip" data-query="Location">Location</button>
+            <button class="chip" data-query="Events">Events</button>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <input type="text" class="input-field" id="userInput" placeholder="Ask about AWH College..."
+                autocomplete="off">
+            <button class="send-btn" id="sendBtn" aria-label="Send Message">
+                <svg viewBox="0 0 24 24">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Launcher Button (Floating Action Button) -->
+    <button class="chat-launcher visible" id="chatLauncher" aria-label="Open Chat">
+        <span class="launcher-text">How can I help you?</span>
+        <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none"
+            stroke-linecap="round" stroke-linejoin="round" style="color: white;">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
